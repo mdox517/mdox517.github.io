@@ -1,0 +1,238 @@
+/* 
+  Author: Michael Dox
+  Date: 8/19/2025
+  Style Sheet: Final Project
+*/
+
+body {
+  background-color: #f9f5ff;
+  color: #2e003e;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0 auto;
+  padding: 0;
+  max-width: 1600px;
+  min-width: 320px;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #b799ff;
+  color: white;
+  padding: 2rem 1rem;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+}
+
+nav {
+  background-color: #dcd0ff;
+  text-align: center;
+  padding: 0.75rem;
+  box-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.05);
+}
+
+nav a {
+  color: #2e003e;
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: bold;
+  padding: 0.4rem 0.6rem;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover,
+nav a:focus {
+  background-color: #c5b3ff;
+  color: white;
+}
+
+main {
+  padding: 2rem 1.5rem;
+}
+
+.content-container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+footer {
+  background-color: #b799ff;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+footer a {
+  color: #fff;
+  text-decoration: underline;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #e3dbff;
+}
+
+ul, ol {
+  padding-left: 2rem;
+  margin-top: 1rem;
+}
+
+ul li, ol li {
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+ol {
+  counter-reset: item;
+}
+
+ol li {
+  margin-bottom: 0.75rem;
+  line-height: 1.5;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1.5rem;
+  box-shadow: 0 0 8px rgba(0,0,0,0.05);
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 0.75rem;
+  text-align: left;
+}
+
+th {
+  background-color: #e6e6ff;
+  color: #2e003e;
+}
+
+td {
+  background-color: #fff;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1rem 0;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.horizontal-section {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+  align-items: flex-start;
+}
+
+.blog-content, .project-card {
+  flex: 1 1 45%;
+}
+
+.project-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.project-card {
+  background-color: #f3e8ff;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+  flex: 1 1 45%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+#intro-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: center;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+#intro-section p {
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+.image-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 1.5rem 0;
+  flex-wrap: wrap;
+}
+
+.experience-img {
+  flex: 1;
+  max-width: 32%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+.experience-section {
+  background-color: #ffffff;
+  padding: 1.5rem 2rem;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+  margin-bottom: 2rem;
+}
+
+.experience-section h2 {
+  margin-bottom: 0.75rem;
+}
+
+@media screen and (max-width: 768px) {
+  nav a {
+    display: block;
+    margin: 0.5rem 0;
+  }
+  #intro-section {
+    flex-direction: column;
+    text-align: center;
+  }
+  .horizontal-section {
+    flex-direction: column;
+  }
+  .blog-content, .project-card {
+    flex: 1 1 100%;
+  }
+  .project-cards {
+    flex-direction: column;
+  }
+  #intro-section img, .experience-img {
+    max-width: 100%;
+  }
+}
+

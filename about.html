@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- 
+  Author: Michael Dox
+  Date: 8/19/2025
+  Assignment: Final Project
+-->
+<head>
+  <meta charset="UTF-8">
+  <title>About - Michael Dox</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .content-box {
+      background-color: white;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      margin: 1rem 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>About Me</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="experience.html">Experience</a>
+    <a href="contact.html">Contact</a>
+    <a href="blog.html">Blog</a>
+    <a href="projects.html">Projects</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <main>
+    <section id="bio-section" class="content-box">
+      <p>
+        Hi! I'm Michael Dox, a computer science student at Stevens Institute of Technology. 
+        I have a passion for data science, machine learning, and problem-solving across various engineering fields. 
+        Outside of technology, I love exploring new places, learning about different cultures, and taking on challenges that push me out of my comfort zone.
+        I especially enjoy doing things with the outdoors since my course work and career keep me working with computers. However, during the week I usually
+        just decompress by playing video games with my friends, and we've been on a bit of a Marvel Rivals tear recently.
+      </p>
+    </section>
+
+    <section id="bio-bucket" class="content-box" style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 1rem; margin-top: 2rem;">
+      
+      <figure id="bio-image" style="flex: 1; min-width: 200px; text-align: center;">
+        <div style="display: flex; justify-content: center;">
+          <img src="profile_bio.jpg" alt="Michael Dox" style="width: auto; height: auto;">
+        </div>
+        <figcaption>Me trying to fix my fishing gear</figcaption>
+      </figure>
+
+      <div id="bucket-list" style="flex: 1; min-width: 250px;">
+        <h2>My Bucket List</h2>
+        <table style="width: 100%;">
+          <colgroup>
+            <col style="width: 45%;">
+            <col style="width: 35%;">
+            <col style="width: 20%;">
+          </colgroup>
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>Location/Details</th>
+              <th>Priority</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Visit the West Coast</td>
+              <td>California, Washington, or Oregon</td>
+              <td>High</td>
+            </tr>
+            <tr>
+              <td>Skydiving</td>
+              <td>Outdoor adventure experience</td>
+              <td>Medium</td>
+            </tr>
+            <tr>
+              <td>Learn to play piano</td>
+              <td>Take lessons locally or online</td>
+              <td>High</td>
+            </tr>
+            <tr>
+              <td>Hike the Appalachian Trail</td>
+              <td>Eastern United States</td>
+              <td>Medium</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <figure id="bio-video" style="flex: 1; min-width: 200px; text-align: center;">
+        <h2>Kayaking Shenanigans</h2>
+        <video style="width: 100%; height: auto;" controls>
+          <source src="kayak_video.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <figcaption>My friends paddling their hearts out in inflatable kayaks</figcaption>
+      </figure>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Michael Dox</p>
+  </footer>
+
+</body>
+</html>
